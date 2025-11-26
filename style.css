@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --canva-purple: #6a1b9a; /* Example purple, adjust as needed */
+    --canva-blue: #00bcd4;   /* Example blue, adjust as needed */
+    --canva-text-light: #ffffff;
+    --canva-text-dark: #333333;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5; /* Fallback */
+    color: var(--canva-text-light);
+    overflow-x: hidden; /* Prevent horizontal scroll from decorative elements */
+}
+
+/* Background Gradient for Hero Section */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; /* Full viewport height */
+    background: linear-gradient(135deg, #6b40e7, #1ad6c5); /* Deep purple to teal */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 60px; /* Space for fixed header */
+    box-sizing: border-box;
+}
+
+/* Navbar Styling */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1); /* Slightly transparent background */
+    padding: 15px 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar .logo {
+    font-family: 'Pacifico', cursive; /* A script font for Canva logo */
+    font-size: 28px;
+    color: var(--canva-text-light);
+    font-weight: bold;
+}
+
+.navbar .nav-links a {
+    color: var(--canva-text-light);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+    color: var(--canva-blue); /* Highlight on hover */
+}
+
+.navbar .auth-buttons .btn {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar .auth-buttons .sign-up {
+    background-color: #9c27b0; /* Purple button */
+    color: var(--canva-text-light);
+}
+
+.navbar .auth-buttons .sign-up:hover {
+    background-color: #af52bf;
+}
+
+.navbar .auth-buttons .log-in {
+    background-color: var(--canva-text-light); /* White button */
+    color: var(--canva-text-dark);
+}
+
+.navbar .auth-buttons .log-in:hover {
+    background-color: #e0e0e0;
+}
+
+
+/* Hero Content */
+.hero-content {
+    max-width: 900px;
+    padding: 20px;
+    margin-top: -60px; /* Adjust for padding-top on hero-section */
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    /* text-shadow: 2px 2px 4px rgba(0,0,0,0.3); */
+}
+
+.hero-content p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.cta-buttons .btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.cta-buttons .primary-cta {
+    background-color: var(--canva-text-light); /* White background */
+    color: var(--canva-text-dark); /* Dark text */
+}
+
+.cta-buttons .secondary-cta {
+    background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    color: var(--canva-text-light);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Decorative Elements (Basic Placeholders) */
+.decorative-elements {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 150px; /* Adjust height as needed */
+    /* Background wave or specific shapes could go here */
+}
+
+.element {
+    position: absolute;
+    opacity: 0.7;
+}
+
+.t-icon {
+    bottom: 30px;
+    left: 20%; /* Example position */
+    font-size: 50px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.3);
+    transform: rotate(-15deg);
+}
+
+.grad-cap {
+    bottom: 20px;
+    right: 15%; /* Example position */
+    width: 80px;
+    height: 40px;
+    background-color: #9c27b0; /* Purple color */
+    border-radius: 5px;
+    transform: rotate(20deg);
+}
+.grad-cap::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: 15px;
+    width: 50px;
+    height: 5px;
+    background-color: gold;
+    transform: rotate(45deg);
+}
+.grad-cap::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    width: 40px;
+    height: 40px;
+    background-color: #9c27b0;
+    border-radius: 50%;
+}
